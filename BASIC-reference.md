@@ -29,11 +29,23 @@ variable = <expr>
 ```
 `LET` can be omitted.
 
+### CLS
+Clears screen and move cursor to first row, first column.
+
 ### CONT
 Continue execution after a `STOP` statement. If program was interrupted using Esc key can't resume execution.
 
+### DIM
+Declares  an array. 
+```
+10 DIM a(100)
+20 DIM a$(5)
+30 DIM matrix(5,5)
+```
+Line 10 declares an array of 100 numbers. Line 20 declares an array of 5 strings. Line 30 declares an array of 5x5 numbers.
+
 ### FOR ... NEXT
-Executes a loop for a specified times.
+Executes a loop for a defined number of times.
 ```
 100 FOR var=startValue TO endValue STEP stepValue
 ...
@@ -63,6 +75,18 @@ Jumps to line.
 
 ```
 220 GOTO 120
+```
+
+### GOSUB ... RETURN
+Calls a subroutine, e.g. a code that can be called from different part of program.
+```
+230 GOSUB 500
+...
+...
+500 REM Asks for value
+510 PRINT "Enter an int:"
+520 INPUT n
+530 RETURN
 ```
 
 ### IF ... THEN
@@ -111,7 +135,8 @@ LIST 100,120
 110 FOR i=0 TO 100
 120 PRINT i
 ```
-
+### NEW
+Deletes program and data from memory, preparing system for a new program. Deleted program cannot be recovered.
 
 ### PRINT
 Output characters and number to display. 
@@ -168,11 +193,10 @@ To resume execution use command `CONT` from prompt.
 
 
 
-NEW
-GOSUB lineNumber
-RETURN
+
+
 DIM variable(n1,n2...)
-CLS
+
 PAUSE milliseconds
 POSITION x,y sets the cursor
 PIN pinNum, value (0 = low, non-zero = high)
