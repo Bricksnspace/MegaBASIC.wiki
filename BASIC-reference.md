@@ -32,12 +32,49 @@ variable = <expr>
 ### CONT
 Continue execution after a `STOP` statement. If program was interrupted using Esc key can't resume execution.
 
+### FOR ... NEXT
+Executes a loop for a specified times.
+```
+100 FOR var=startValue TO endValue STEP stepValue
+...
+...
+200 NEXT var
+```
+Assign `startValue` tor `var`, adding `stepValue` at the end of every loop, exiting when `var` is greater to `endValue`, or when `var` is less than `endValue` if `stepValue  is negative. If `STEP stepValue` is missing, default value of 1 is used.
+
+Examples:
+```
+200 FOR i=1 TO 200
+...
+230 NEXT i
+```
+Executes exactly 200 loops, and:
+
+```
+20 FOR i=20 TO 0 STEP -1
+...
+50 NEXT i
+```
+
+executes 21 loops. 
+
 ### GOTO
 Jumps to line.
 
 ```
 220 GOTO 120
 ```
+
+### IF ... THEN
+Checks a condition and execute all the statement after `THEN`
+
+```
+420 IF a=0 THEN GOTO 500
+...
+470 IF c<>0 THEN c=42:GOTO 230
+```
+
+In line 470 if c is not zero assign 42 to c and jumps to line 230.
 
 ### INPUT
 Accept data from user.
@@ -130,9 +167,7 @@ To resume execution use command `CONT` from prompt.
 
 
 
-IF <expr> THEN cmd e.g. IF a>10 THEN a = 0: GOTO 20
-FOR variable = start TO end STEP step
-NEXT variable
+
 NEW
 GOSUB lineNumber
 RETURN
