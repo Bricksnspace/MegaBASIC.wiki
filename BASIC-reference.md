@@ -1,3 +1,11 @@
+### Operators
+Operators supported:
+* Arithmetic: + - * / MOD and unary minus
+* Logical: AND OR NOT
+* Comparison: = <> (not equal) >= <= < >
+* String: + (concatenation)
+* Precedence: ( )
+
 ### Variables and assignment
 Variables are eight character identifiers, starting with a letter:
 ```
@@ -18,7 +26,7 @@ There are four variable type:
 * numeric `A=12,34`
 * string `A$="Hello!"`
 * numeric array `A(2)=42`
-* string array `A$(3)="Third string"
+* string array `A$(3)="Third string"`
 String variables contains any number of characters and is identified by dollar sign after variable name.
 
 To assign a value to variable:
