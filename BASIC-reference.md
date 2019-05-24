@@ -1,13 +1,97 @@
+### Variables and assignment
+Variables are eight character identifiers, starting with a letter:
+```
+a
+val42
+Longname
+```
+All names are case insensitive:
+```
+varname
+VARname
+VarName
+VARNAME
+```
+refers all to same variable.
+
+There are four variable type:
+* numeric `A=12,34`
+* string `A$="Hello!"`
+* numeric array `A(2)=42`
+* string array `A$(3)="Third string"
+String variables contains any number of characters and is identified by dollar sign after variable name.
+
+To assign a value to variable:
+
+```
+LET variable = <expr>
+variable = <expr>
+```
+`LET` can be omitted.
+
+### GOTO
+
+
+### LIST
+Print program listing on display.
+
+```
+LIST [start][,end]
+```
+
+If you specify a line number, LIST will print program lines starting at that number:
+
+```
+LIST 100
+100 PRINT "Hello!"
+110 FOR i=0 TO 100
+120 PRINT i
+130 NEXT i
+...
+```
+You can also specify a second number, that limit listing up to that:
+```
+LIST 100,120
+100 PRINT "Hello!"
+110 FOR i=0 TO 100
+120 PRINT i
+```
+
+
 ### PRINT
-Output character and number to diplay
+Output characters and number to display. 
 
 `PRINT <expr>;<expr>... e.g. PRINT "A=";a`
 
-LET variable = <expr> e.g. LET A$="Hello".
-variable = <expr> e.g. A=5
-LIST [start],[end] e.g. LIST or LIST 10,100
+Use semicolon (;) to separate elements that goes on same line:
+
+`PRINT "PI=";3.1415`
+
+writes:
+
+`PI=3.1415`
+
+Use semicolon at end end of line to avoid cursor jumping on newline:
+
+```
+PRINT "PI=";
+PRINT 3.1415
+```
+
+writes:
+
+`PI=3.1415`
+
+### RUN
+Executes a program.
+```
 RUN [lineNumber]
-GOTO lineNumber
+```
+If you specify a line number, program starts running from that line.
+
+To stop program, press 'Esc' key.
+
+
 REM <comment> e.g. REM ** My Program ***
 STOP
 CONT (continue from a STOP)
