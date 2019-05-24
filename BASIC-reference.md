@@ -138,6 +138,21 @@ LIST 100,120
 ### NEW
 Deletes program and data from memory, preparing system for a new program. Deleted program cannot be recovered.
 
+### PAUSE
+Stop execution for given milliseconds. It uses Arduino `delay()` function.
+```
+40 PAUSE 2000
+```
+Stops for two seconds.
+
+### POSITION
+Move cursor to column,row. 
+```
+30 POSITION 4,6
+40 PRINT "X"
+```
+Print a capital x on row 6, column 4.
+
 ### PRINT
 Output characters and number to display. 
 
@@ -195,10 +210,10 @@ To resume execution use command `CONT` from prompt.
 
 
 
-DIM variable(n1,n2...)
 
-PAUSE milliseconds
-POSITION x,y sets the cursor
+
+
+
 PIN pinNum, value (0 = low, non-zero = high)
 PINMODE pinNum, mode ( 0 = input, 1 = output)
 LOAD (from internal EEPROM)
