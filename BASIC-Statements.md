@@ -233,15 +233,3 @@ LOAD "filename", SAVE "filename, DIR, DELETE "filename" if using with external E
 INKEY$ - returns (and eats) the last key pressed buffer (non-blocking). e.g. PRINT INKEY$
 RND - random number betweeen 0 and 1. e.g. LET a = RND
 
-Functions
-
-LEN(string) e.g. PRINT LEN("Hello") -> 5
-VAL(string) e.g. PRINT VAL("1+2")
-INT(number) e.g. INT(1.5)-> 1
-STR$(number) e.g. STR$(2) -> "2"
-LEFT$(string,n)
-RIGHT$(string,n)
-MID$(string,start,n)
-PINREAD(pin) - see Arduino digitalRead()
-ANALOGRD(pin) - see Arduino analogRead()
-
