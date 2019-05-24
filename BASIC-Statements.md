@@ -153,6 +153,17 @@ Stop execution for given milliseconds. It uses Arduino `delay()` function.
 ```
 Stops for two seconds.
 
+### PIN
+Write a logical value on Arduino pin.
+```
+30 PIN 12,0
+40 PIN 7,3
+```
+Line 30 write a low level on pin 12. Line 40 write an high level on pin 7. Any value not zero is defined as logical '1'
+
+### PINMODE
+Define Arduino PIN configuration.
+
 ### POSITION
 Move cursor to column,row. 
 ```
@@ -222,7 +233,7 @@ To resume execution use command `CONT` from prompt.
 
 
 
-PIN pinNum, value (0 = low, non-zero = high)
+
 PINMODE pinNum, mode ( 0 = input, 1 = output)
 LOAD (from internal EEPROM)
 SAVE (to internal EEPROM) e.g. use SAVE + to set auto-run on boot flag
