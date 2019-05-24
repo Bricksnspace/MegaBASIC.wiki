@@ -8,4 +8,8 @@ Project is a fork of Robin Edwards [ArduinoBASIC](https://github.com/robinhedwar
 ### Hardware
 Core is an Arduino Mega, chosen for its big flash memory, that allow more space for functions. There is support for a display, a keyboard and a SD card slot.
 
-See Appropriate setctions for details about supported hardware.
+See appropriate sections for details about supported hardware.
+
+### Software
+MegaBASIC is a dialect derived from [Tiny BASIC](http://www.ittybittycomputers.com/IttyBitty/TinyBasic/) with added functions for interfacing with Arduino hardware (digital and analog pins), graphic commands and file save and load from SD card.
+
