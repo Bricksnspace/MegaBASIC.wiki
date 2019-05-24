@@ -29,8 +29,26 @@ variable = <expr>
 ```
 `LET` can be omitted.
 
-### GOTO
+### CONT
+Continue execution after a `STOP` statement. If program was interrupted using Esc key can't resume execution.
 
+### GOTO
+Jumps to line.
+
+```
+220 GOTO 120
+```
+
+### INPUT
+Accept data from user.
+```
+INPUT variable
+```
+
+```
+200 PRINT "Value for A:"
+210 INPUT a
+```
 
 ### LIST
 Print program listing on display.
@@ -82,6 +100,14 @@ writes:
 
 `PI=3.1415`
 
+### REM
+A comment. Line is ignored.
+
+```
+230 REM this is a comment. 
+240 REM This line is ignored
+```
+
 ### RUN
 Executes a program.
 ```
@@ -91,11 +117,19 @@ If you specify a line number, program starts running from that line.
 
 To stop program, press 'Esc' key.
 
+### STOP
+Stop program execution.
 
-REM <comment> e.g. REM ** My Program ***
-STOP
-CONT (continue from a STOP)
-INPUT variable e.g. INPUT a$ or INPUT a(5,3)
+```
+100 PRINT "STOP here"
+110 STOP
+120 PRINT "Resume running"
+```
+To resume execution use command `CONT` from prompt.
+
+
+
+
 IF <expr> THEN cmd e.g. IF a>10 THEN a = 0: GOTO 20
 FOR variable = start TO end STEP step
 NEXT variable
