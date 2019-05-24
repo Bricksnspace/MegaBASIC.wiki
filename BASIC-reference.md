@@ -7,7 +7,7 @@ Operators supported:
 * Precedence: ( )
 
 ### Variables and assignment
-Variables are eight character identifiers, starting with a letter:
+Variables are eight alphanumeric character identifiers, starting with a letter:
 ```
 a
 val42
