@@ -44,13 +44,15 @@ Clears screen and move cursor to first row, first column.
 Continue execution after a `STOP` statement. If program was interrupted using Esc key can't resume execution.
 
 ### DIM
-Declares  an array. 
+Declares an array. 
 ```
 10 DIM a(100)
 20 DIM a$(5)
 30 DIM matrix(5,5)
 ```
 Line 10 declares an array of 100 numbers. Line 20 declares an array of 5 strings. Line 30 declares an array of 5x5 numbers.
+
+Array index starts at 1 (I know, I know...)
 
 ### FOR ... NEXT
 Executes a loop for a defined number of times.
@@ -163,6 +165,14 @@ Line 30 write a low level on pin 12. Line 40 write an high level on pin 7. Any v
 
 ### PINMODE
 Define Arduino PIN configuration.
+```
+PINMODE 4,1
+```
+set pin 4 as OUTPUT. Accepted values are: 
+* 0 - pin set as INPUT
+* 1 - pin set as OUTPUT
+* 2 - pin set as IMPUT_PULLUP
+
 
 ### POSITION
 Move cursor to column,row. 
