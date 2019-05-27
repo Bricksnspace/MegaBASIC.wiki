@@ -2,6 +2,13 @@ Graphic functions are available only on graphic display. If you use serial conso
 
 Coordinate 0,0 are top left on screen, x grows from left to right, y grows from top to bottom.
 
+### Index
+* [COLOR r,g,b](#color-rgb)
+* [LINE x,y,x1,y1](#line-xyx1y1)
+* [PLOT x,y](#plot-xy)
+* [RECT x,y,w,h](#rect-xywh)
+
+
 ### COLOR r,g,b
 Change current color for graphic functions. Parameters are red, green and blue component for new color, from 0 to 255.  
 If display is monochrome, r=g=b=0 is black (pixel is off), if any component is not zero, it is used as white (pixel is on).
