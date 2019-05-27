@@ -54,6 +54,9 @@ Line 10 declares an array of 100 numbers. Line 20 declares an array of 5 strings
 
 Array index starts at 1 (I know, I know...)
 
+### FREE
+Prints free program memory in bytes.
+
 ### FOR ... NEXT
 Executes a loop for a defined number of times.
 ```
