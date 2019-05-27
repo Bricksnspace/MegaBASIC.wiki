@@ -18,7 +18,7 @@ See analogRead() in Arduino Reference.
 ### CHR$(num)
 Returns a single character string, whose ASCII code is `num`
 ```
-PRINT chr$(33)
+PRINT CHR$(33)
 !
 ```
 
