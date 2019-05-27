@@ -161,7 +161,7 @@ Write a logical value on Arduino pin.
 30 PIN 12,0
 40 PIN 7,3
 ```
-Line 30 write a low level on pin 12. Line 40 write an high level on pin 7. Any value not zero is defined as logical '1'
+Line 30 write a low level on pin 12. Line 40 write an high level on pin 7. Any non-zero value is defined as logical '1'
 
 ### PINMODE
 Define Arduino PIN configuration.
@@ -244,7 +244,6 @@ To resume execution use command `CONT` from prompt.
 
 
 
-PINMODE pinNum, mode ( 0 = input, 1 = output)
 LOAD (from internal EEPROM)
 SAVE (to internal EEPROM) e.g. use SAVE + to set auto-run on boot flag
 LOAD "filename", SAVE "filename, DIR, DELETE "filename" if using with external EEPROM.
