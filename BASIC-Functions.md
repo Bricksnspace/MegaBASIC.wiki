@@ -1,3 +1,11 @@
+### ASC(string)
+Returns ASCII code for first char in "string"
+```
+PRINT ASC("Hello")
+72
+```
+
+
 ### ANALOGRD(pin)
 Read analog value from pin.
 ```
