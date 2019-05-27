@@ -23,7 +23,7 @@ PRINT chr$(33)
 ```
 
 ### COS(angle)
-Return the cosine of `angle`. Angle are in degree.
+Return the cosine of `angle`. Angles are in degree.
 ```
 PRINT COS(90)
 0
