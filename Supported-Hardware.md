@@ -7,6 +7,6 @@
 ## Keyboard
 * Serial via Arduino USB port. You can use a serial terminal as a keyboard (see Display above)
 * PS/2 keyboard. Using Arduino PS/2 library (see library documentation for wiring).
-* (coming soon) XBox360 Chatpad modified as a tinyu keyboard.
-* (planned) mini keyboard with PCB and electronics, with real buttons.
+* (coming soon) XBox360 Chatpad modified as a tiny keyboard.
+
 
