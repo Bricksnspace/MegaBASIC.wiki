@@ -4,7 +4,7 @@ Returns ASCII code for first char in "string"
 PRINT ASC("Hello")
 72
 ```
-
+If string is empty returns 0.
 
 ### ANALOGRD(pin)
 Read analog value from pin.
@@ -14,6 +14,20 @@ PRINT ANALOGRD(15)
 ```
 Read analog value from pin A1 (15 in Arduino Uno).  
 See analogRead() in Arduino Reference.
+
+### CHR$(num)
+Returns a single character string, whose ASCII code is `num`
+```
+PRINT chr$(33)
+!
+```
+
+### COS(angle)
+Return the cosine of `angle`. Angle are in degree.
+```
+PRINT COS(90)
+0
+```
 
 ### INT(number)
 Returns the integer part of a number.
@@ -58,12 +72,27 @@ PRINT RIGHT$("Hello!",3)
 lo!
 ```
 
+### SIN(angle)
+Return the sine of `angle`. Angles are in degree.
+```
+PRINT SIN(90)
+1
+```
+
 ### STR$(number)
 Convert number to string.
 ```
 PRINT STR$(23)+"AA"
 23AA
 ```
+
+### TAN(angle)
+Returns tangent of `angle`. Anglres are in degree.
+```
+PRINT TAN(45)
+1
+```
+
 
 ### VAL(string)
 Evaluate "string" as numeric expression and return result.
