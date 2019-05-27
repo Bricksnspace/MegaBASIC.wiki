@@ -1,10 +1,19 @@
-### ASC(string)
-Returns ASCII code for first char in "string"
-```
-PRINT ASC("Hello")
-72
-```
-If string is empty returns 0.
+### INDEX
+* [ANALOGRD(pin)](#analogrdpin)
+* [ASC(string)](#ascstring)
+* [CHR$(num)](#chrnum)
+* [COS(angle)](#cosangle)
+* [INT(number)](#intnumber)
+* [LEFT$(string,n)](#leftstringn)
+* [LEN(string)](#lenstring)
+* [MID$(string,start,n)](#midstringstartn)
+* [PINREAD(pin)](#pinreadpin)
+* [RIGHT$(string,n)](#rightstringn)
+* [SIN(angle)](#sinangle)
+* [STR$(number)](#strnumber)
+* [TAN(angle)](#tanangle)
+* [VAL(string)](#valstring)
+
 
 ### ANALOGRD(pin)
 Read analog value from pin.
@@ -14,6 +23,14 @@ PRINT ANALOGRD(15)
 ```
 Read analog value from pin A1 (15 in Arduino Uno).  
 See analogRead() in Arduino Reference.
+
+### ASC(string)
+Returns ASCII code for first char in "string"
+```
+PRINT ASC("Hello")
+72
+```
+If string is empty returns 0.
 
 ### CHR$(num)
 Returns a single character string, whose ASCII code is `num`
