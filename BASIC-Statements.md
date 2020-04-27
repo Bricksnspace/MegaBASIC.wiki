@@ -174,7 +174,7 @@ PINMODE 4,1
 set pin 4 as OUTPUT. Accepted values are: 
 * 0 - pin set as INPUT
 * 1 - pin set as OUTPUT
-* 2 - pin set as IMPUT_PULLUP
+* 2 - pin set as INPUT_PULLUP
 
 
 ### POSITION
