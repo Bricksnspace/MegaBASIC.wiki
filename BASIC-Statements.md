@@ -1,6 +1,6 @@
 ### Index
 * [Operators](#operators)
-* [Variables and assignment)(#variables-and-assignment)
+* [Variables and assignment](#variables-and-assignment)
 * [CLS](#cls)
 * [CONT](#cont)
 * [DIM](#dim)
