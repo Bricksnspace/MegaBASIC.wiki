@@ -9,8 +9,21 @@ Coordinate 0,0 are top left on screen, x grows from left to right, y grows from 
 * [RECT x,y,w,h](#rect-xywh)
 
 
+### BGR r,g,b
+Change current background color for text and graphic. Parameters are red, green and blue component for new color, from 0 to 255.
+If display is monochrome, r=g=b=0 is black (pixel is off), if any component is not zero, it is used as white (pixel is on).
+```
+30 COLOR 0,0,0
+40 REM black
+50 BGR 255,255,0
+60 REM yellow
+50 PRINT "Hello!"
+```
+Print "Hello!" in black on yellow background.
+
+
 ### COLOR r,g,b
-Change current color for graphic functions. Parameters are red, green and blue component for new color, from 0 to 255.  
+Change current color for text and graphic functions. Parameters are red, green and blue component for new color, from 0 to 255.  
 If display is monochrome, r=g=b=0 is black (pixel is off), if any component is not zero, it is used as white (pixel is on).
 ```
 30 COLOR 0,0,0
