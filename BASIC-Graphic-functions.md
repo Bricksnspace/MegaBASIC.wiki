@@ -2,6 +2,13 @@ Graphic functions are available only on graphic display. If you use serial conso
 
 Coordinate 0,0 are top left on screen, x grows from left to right, y grows from top to bottom.
 
+### Index
+* [BGR r,g,b](#bgr-rgb)
+* [CIRCLE x,y,r](#circle-xyr)
+* [COLOR r,g,b](#color-rgb)
+* [LINE x,y,x1,y1](#line-xyx1y1)
+* [PLOT x,y](#plot-xy)
+* [RECT x,y,w,h](#rect-xywh)
 
 ### BGR r,g,b
 Change current background color for text and graphic. Parameters are red, green and blue component for new color, from 0 to 255.
@@ -15,6 +22,14 @@ If display is monochrome, r=g=b=0 is black (pixel is off), if any component is n
 ```
 Print "Hello!" in black on yellow background.
 
+### CIRCLE x,y,r
+Draws a circle centered in x,y with radius r in pixel, using current color.
+```
+30 COLOR 0,255,255
+40 REM cyan
+50 CIRCLE 100,100,30
+```
+Draws a cyan circle.
 
 ### COLOR r,g,b
 Change current color for text and graphic functions. Parameters are red, green and blue component for new color, from 0 to 255.  
