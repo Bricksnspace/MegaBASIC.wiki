@@ -1,4 +1,9 @@
 ### Index
+* [Operators](#operators)
+* [Variables and assignment)(#variables-and-assignment)
+* [CLS](#cls)
+* [CONT](#cont)
+* [DIM](#dim)
 
 ### Operators
 Operators supported:
