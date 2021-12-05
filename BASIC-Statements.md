@@ -72,7 +72,7 @@ Executes a loop for a defined number of times.
 ...
 200 NEXT var
 ```
-Assign `startValue` tor `var`, adding `stepValue` at the end of every loop, exiting when `var` is greater to `endValue`, or when `var` is less than `endValue` if `stepValue  is negative. If `STEP stepValue` is missing, default value of 1 is used.
+Assign `startValue` tor `var`, adding `stepValue` at the end of every loop, exiting when `var` is greater to `endValue`, or when `var` is less than `endValue` if `stepValue` is negative. If `STEP stepValue` is missing, default value of 1 is used.
 
 Examples:
 ```
